@@ -1,1 +1,1 @@
-Welcome to the lamababy wiki!
+Haven’t got time to show the new baby-sitter around your home? Use our app to create an augmented reality treasure map to locate useful items around your home, like children’s medicine. Other features include the ability to set reminders for the baby-sitter to prompt them for certain actions like bathing and bed-time. Little Timmy likes a particular book before bed? Put that in the app along with its location in A.R.!
